@@ -3,7 +3,8 @@ Collection of my Newelle Extensions. Extensions are organized into the following
 - `llm/` – LLM provider extensions
 - `tools/` – Tool extensions
 - `tts/` – TTS extensions
-- `legacy/` – Deprecated extensions
+- `mini-apps/` – Mini-app extensions
+- `legacy/` Deprecated extensions
 
 ## Hyperbolic
 Example of extension using `OpenAIHandler`. It adds the Hyperbolix.xyz support to Newelle.
@@ -56,3 +57,8 @@ Example of an extension that replace codeblocks with responses to give to the LL
 There is also a more advanced integration with Tools, used in Nyarch Assistant. 
 
 [Extension file](https://github.com/FrancescoCaracciolo/NewelleExtensions/blob/main/tools/arch_tools.py)
+
+## API Request Logs
+Example of Newelle mini-app. It adds a tab that shows the requests logged by the built-in OpenAI-compatible API server (enable "Save API logs to a JSON file" in the API interface settings). Requests are listed on the left and the selected one is displayed as a chat transcript, with the assistant response. The list updates live, and can be paused, cleared or revealed in the file manager.
+
+[Extension file](https://github.com/FrancescoCaracciolo/NewelleExtensions/blob/main/mini-apps/request_logs.py)
